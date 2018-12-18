@@ -4,7 +4,7 @@ A GUI interfaced software to log multiple instruments via ethernet, usb or seria
 
 `./datalogger-gui.py`
 
-![screenshot](doc/datalogger-gui.png)
+![screenshot](datalogger-gui.png)
 
 ## Usage
 
